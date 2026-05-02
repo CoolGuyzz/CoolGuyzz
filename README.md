@@ -1,16 +1,14 @@
-## Hi there 👋
+Hi there, I'm Cool Guy, heh. Call me CG for short
 
-<!--
-**CoolGuyzz/CoolGuyzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+Im not good with GitHub formatting so this one was done under the help of my friend
+<details> <summary> More information Idk </summary>
+  
+Where you can find me: Spawn/Bakery/Market (Safe Indonesia), Bakery/Market (Safe Server 1)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm not good at reading "tone" based off your sentence so if you feels off, tell me right away
+
+Fandom: Creepypasta, Slashers (main), DbD as well, SCP, Analog Horror, Neon Revenge, BoBoiBoy (any seasons), Gorillaz
+
+</details>
