@@ -1,3 +1,6 @@
+
+
+
 Hi there, I'm Cool Guy, heh. Call me CG for short
 
 ---
@@ -12,3 +15,6 @@ I'm not good at reading "tone" based off your sentence so if you feels off, tell
 Fandom: Creepypasta, Slashers (main), DbD as well, SCP, Analog Horror, Neon Revenge, BoBoiBoy (any seasons), Gorillaz
 
 </details>
+
+<img width="720" height="90" alt="213155" src="https://github.com/user-attachments/assets/e7d304d7-2169-4807-8635-374ddcfb5ddc" />
+<sub><a href="https://github.com/PT-FANtastic-Hall">PT-FANtastic-Hall</a>
