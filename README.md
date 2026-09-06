@@ -1,18 +1,24 @@
+<p align="center"><img width="320" height="308" alt="213164" src="https://github.com/user-attachments/assets/60100d41-4a1e-4adc-811e-5fbdb26b8d66" /></p>
 
-
-
-Hi there, I'm Cool Guy, heh. Call me CG for short
+<p align="center">
+  Hi there, I'm Cool Guy, heh. Call me CG for short.
+</p>
 
 ---
 
-Im not good with GitHub formatting so this one was done under the help of my friend
+Im not good with GitHub formatting so this one was done under the help of my cousin
 <details> <summary> More information Idk </summary>
+
+<img width="460" height="455" alt="213159" src="https://github.com/user-attachments/assets/10a06ae5-4061-42bd-badf-ce9d10be7e63" />
+<p align="right"><sub>@MacNCheese0990 is the Horangi to my König.</sub></p>
+
+
   
-Where you can find me: Spawn/Bakery/Market (Safe Indonesia), Bakery/Market (Safe Server 1)
+<p align="center">Where you can find me: Spawn/Bakery/Market (Safe Indonesia), Bakery/Market (Safe Server 1)</p>
 
-I'm not good at reading "tone" based off your sentence so if you feels off, tell me right away
+<p align="center">I'm not good at reading "tone" based off your sentence so if you feels off, tell me right away</p>
 
-Fandom: Creepypasta, Slashers (main), DbD as well, SCP, Analog Horror, Neon Revenge, BoBoiBoy (any seasons), Gorillaz
+<p align="center">Fandom: Creepypasta, Slashers (main), DbD as well, SCP, Analog Horror, Neon Revenge, BoBoiBoy (any seasons), Gorillaz</p>
 
 </details>
 
